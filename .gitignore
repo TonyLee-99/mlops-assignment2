@@ -1,0 +1,25 @@
+# Dataset (too large for GitHub)
+athletes.csv
+
+# MLflow tracking store (auto-generated, re-run pipeline to regenerate)
+mlruns/
+
+# Feast generated files
+feature_repo/data/
+
+# Class materials
+class material/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.matplotlib-cache/
+
+# OS
+.DS_Store
+.idea/
+.vscode/
